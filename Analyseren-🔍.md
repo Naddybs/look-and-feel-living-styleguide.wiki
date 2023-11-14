@@ -52,6 +52,7 @@ Iconen zijn kleine afbeeldingen die de gebruiker snel laten begrijpen wat een be
 Media omvat alle visuele en auditieve elementen, content images zijn afbeeldingen die inhoud ondersteunen, en typography gaat overlettertypes. Media en afbeeldingen trekken de aandacht, terwijl typography de leesbaarheid en uitstraling beïnvloedt.
 Media moet relevant zijn, afbeeldingen moeten de boodschap ondersteunen, en typography moet leesbaar en passend zijn.
 
+> typografie
 <img width="600" alt="Schermafbeelding 2023-11-14 om 22 11 33" src="https://github.com/Naddybs/look-and-feel-living-styleguide/assets/144009698/d9365177-726f-4e92-95a0-44d99544ccea">
 
 Bij Funda is het lettertype `Proxima Nova` één van de belangrijkste huisstijl elementen. Het is leesbaar voor zowel web, app als print. Proxima Nova heeft een vriendelijk uiterlijk en is zowel karakteristiek als flexibel.  
@@ -60,6 +61,26 @@ Bij Funda is het lettertype `Proxima Nova` één van de belangrijkste huisstijl 
 * Proxima Nova SemiBold voor koppen en quotes (h1 15em, h2 9em, h3 6em)
 * Voor print kies je een variant tussen Light en Extra Bold
 * Hoe korter het woord of de zin hoe groter de tekst kan zijn
+
+`Do's and Don'ts`
+
+<img width="600" alt="Schermafbeelding 2023-11-14 om 22 53 45" src="https://github.com/Naddybs/look-and-feel-living-styleguide/assets/144009698/2c4db67e-e411-4b48-bcf2-1ac37c33a48e">
+
+> Content and images
+Bij Funda onderscheiden ze vier typen fotografie: menselijke interactie, echte situaties, hoek van perspectief en abstractie. De sfeer van de fotografie wordt gekenmerkt door een warme, open en uitnodigende uitstraling.
+
+* Fotografie en beelden zijn ondersteunend en dragen bij aan het merkgevoel. Past het beeld goed bij (een of meerdere) onze merkwaarden (behulpzaam, betrouwbaar, transparant en gedreven)?
+* Denk daarom goed na bij een beeldkeuze wat moet zeggen of bijdraagt aan de gebruikerservaring. Moet het beeld bijvoorbeeld een bepaalde emotie opwekken of juist het onderwerp verduidelijken? 
+* In fotografie gebruiken we altijd natuurlijk licht en natuurlijke kleuren.
+* Abstracte beelden hebben altijd een relatie met het onderwerp en zijn sturend voor de gebruiker.
+
+`Do's and Don'ts`
+
+<img width="600" alt="Schermafbeelding 2023-11-14 om 23 16 29" src="https://github.com/Naddybs/look-and-feel-living-styleguide/assets/144009698/80d14258-c77f-4fab-a7a0-77039914521d">
+
+> Media
+
+
 
 
 
