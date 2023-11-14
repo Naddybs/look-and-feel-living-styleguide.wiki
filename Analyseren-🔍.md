@@ -32,9 +32,10 @@ Een `interface inventory` is als een soort basis voor het ontwerpen van een webs
 
 > Kleuren zijn de visuele elementen die sfeer en herkenbaarheid toevoegen. Een goede huisstijl kleur is herkenbaar, past bij de identiteit van Funda en zorgt voor een leesbare en aantrekkelijke interface.
 
-<img width="689" alt="Schermafbeelding 2023-11-14 om 20 32 28" src="https://github.com/Naddybs/look-and-feel-living-styleguide/assets/144009698/c0a52245-3c7c-4653-a292-52315f520f8d">
-<img width="678" alt="Schermafbeelding 2023-11-14 om 20 32 54" src="https://github.com/Naddybs/look-and-feel-living-styleguide/assets/144009698/f391b72b-02f5-4274-b4a8-ea5bdbe8918d">
-<img width="681" alt="Schermafbeelding 2023-11-14 om 20 33 18" src="https://github.com/Naddybs/look-and-feel-living-styleguide/assets/144009698/0d82d78e-68c9-4ff4-9270-8a3079027db4">
-<img width="698" alt="Schermafbeelding 2023-11-14 om 20 33 37" src="https://github.com/Naddybs/look-and-feel-living-styleguide/assets/144009698/895f6e6c-8af5-4a1f-bede-4024b679d8a9">
-<img width="679" alt="Schermafbeelding 2023-11-14 om 20 33 55" src="https://github.com/Naddybs/look-and-feel-living-styleguide/assets/144009698/220758b8-9b50-40cf-883d-6e5a766922f8">
-<img width="681" alt="Schermafbeelding 2023-11-14 om 20 34 15" src="https://github.com/Naddybs/look-and-feel-living-styleguide/assets/144009698/cc62a480-eb29-46e7-bd3c-842c3c7dadd0">
+<img width="200" alt="Schermafbeelding 2023-11-14 om 20 32 28" src="https://github.com/Naddybs/look-and-feel-living-styleguide/assets/144009698/c0a52245-3c7c-4653-a292-52315f520f8d">
+<img width="200" alt="Schermafbeelding 2023-11-14 om 20 32 54" src="https://github.com/Naddybs/look-and-feel-living-styleguide/assets/144009698/f391b72b-02f5-4274-b4a8-ea5bdbe8918d">
+<img width="200" alt="Schermafbeelding 2023-11-14 om 20 33 18" src="https://github.com/Naddybs/look-and-feel-living-styleguide/assets/144009698/0d82d78e-68c9-4ff4-9270-8a3079027db4">
+
+<img width="200" alt="Schermafbeelding 2023-11-14 om 20 33 37" src="https://github.com/Naddybs/look-and-feel-living-styleguide/assets/144009698/895f6e6c-8af5-4a1f-bede-4024b679d8a9">
+<img width="200" alt="Schermafbeelding 2023-11-14 om 20 33 55" src="https://github.com/Naddybs/look-and-feel-living-styleguide/assets/144009698/220758b8-9b50-40cf-883d-6e5a766922f8">
+<img width="200" alt="Schermafbeelding 2023-11-14 om 20 34 15" src="https://github.com/Naddybs/look-and-feel-living-styleguide/assets/144009698/cc62a480-eb29-46e7-bd3c-842c3c7dadd0">
