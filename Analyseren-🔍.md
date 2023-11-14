@@ -49,9 +49,26 @@ Het enige punt van aandacht dat ik zou willen benadrukken, is `de toegankelijkhe
 Iconen zijn kleine afbeeldingen die de gebruiker snel laten begrijpen wat een bepaald element doet. Het maakt de website gebruiksvriendelijker en zorgt voor een duidelijke navigatie. De iconen die worden gebruikt passen bij de stijl en typografie van Funda en worden consistent toegepast.
 
 ### Media, Content images, Typography
+Media omvat alle visuele en auditieve elementen, content images zijn afbeeldingen die inhoud ondersteunen, en typography gaat overlettertypes. Media en afbeeldingen trekken de aandacht, terwijl typography de leesbaarheid en uitstraling beïnvloedt.
+Media moet relevant zijn, afbeeldingen moeten de boodschap ondersteunen, en typography moet leesbaar en passend zijn.
+
 <img width="600" alt="Schermafbeelding 2023-11-14 om 22 11 33" src="https://github.com/Naddybs/look-and-feel-living-styleguide/assets/144009698/d9365177-726f-4e92-95a0-44d99544ccea">
-<img width="650" alt="Schermafbeelding 2023-11-14 om 22 45 11" src="https://github.com/Naddybs/look-and-feel-living-styleguide/assets/144009698/f1431527-60b9-4d04-a5ec-4ca38c42c649">
-<img width="600" alt="Schermafbeelding 2023-11-14 om 22 45 47" src="https://github.com/Naddybs/look-and-feel-living-styleguide/assets/144009698/e0721dcf-bd92-4bae-8ff0-4b900202b1c4">
+
+Bij Funda is het lettertype `Proxima Nova` één van de belangrijkste huisstijl elementen. Het is leesbaar voor zowel web, app als print. Proxima Nova heeft een vriendelijk uiterlijk en is zowel karakteristiek als flexibel.  
+> hoe te gebruiken:
+* Proxima Nova Regular voor body teksten
+* Proxima Nova SemiBold voor koppen en quotes (h1 15em, h2 9em, h3 6em)
+* Voor print kies je een variant tussen Light en Extra Bold
+* Hoe korter het woord of de zin hoe groter de tekst kan zijn
+
+
+
+
+
+
+
+
+
 
 
 
