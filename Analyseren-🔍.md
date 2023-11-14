@@ -46,6 +46,10 @@ Het enige punt van aandacht dat ik zou willen benadrukken, is `de toegankelijkhe
 ### Icons
 <img width="879" alt="Schermafbeelding 2023-11-14 om 20 48 27" src="https://github.com/Naddybs/look-and-feel-living-styleguide/assets/144009698/76593f14-6b55-405f-b554-3d999fd7c315">
 
-Iconen
+Iconen zijn kleine afbeeldingen die de gebruiker snel laten begrijpen wat een bepaald element doet. Het maakt de website gebruiksvriendelijker en zorgt voor een duidelijke navigatie. De iconen die worden gebruikt passen bij de stijl en typografie van Funda en worden consistent toegepast.
+
+<img width="675" alt="Schermafbeelding 2023-11-14 om 22 07 37" src="https://github.com/Naddybs/look-and-feel-living-sty
+<img width="678" alt="Schermafbeelding 2023-11-14 om 22 07 56" src="https://github.com/Naddybs/look-and-feel-living-styleguide/assets/144009698/5d6ed85d-6b16-4971-aaf4-4e4ebca4fa79">
+leguide/assets/144009698/1dedf00a-a0b5-48be-af88-fa368269c8f6">
 
 
