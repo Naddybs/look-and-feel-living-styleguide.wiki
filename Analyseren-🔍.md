@@ -42,3 +42,10 @@ Het enige punt van aandacht dat ik zou willen benadrukken, is `de toegankelijkhe
 <img width="200" alt="Schermafbeelding 2023-11-14 om 20 33 37" src="https://github.com/Naddybs/look-and-feel-living-styleguide/assets/144009698/895f6e6c-8af5-4a1f-bede-4024b679d8a9">
 <img width="200" alt="Schermafbeelding 2023-11-14 om 20 33 55" src="https://github.com/Naddybs/look-and-feel-living-styleguide/assets/144009698/220758b8-9b50-40cf-883d-6e5a766922f8">
 <img width="200" alt="Schermafbeelding 2023-11-14 om 20 34 15" src="https://github.com/Naddybs/look-and-feel-living-styleguide/assets/144009698/cc62a480-eb29-46e7-bd3c-842c3c7dadd0">
+
+### Icons
+<img width="879" alt="Schermafbeelding 2023-11-14 om 20 48 27" src="https://github.com/Naddybs/look-and-feel-living-styleguide/assets/144009698/76593f14-6b55-405f-b554-3d999fd7c315">
+
+Iconen
+
+
