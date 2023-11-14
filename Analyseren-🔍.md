@@ -67,7 +67,10 @@ Bij Funda is het lettertype `Proxima Nova` één van de belangrijkste huisstijl 
 <img width="600" alt="Schermafbeelding 2023-11-14 om 22 53 45" src="https://github.com/Naddybs/look-and-feel-living-styleguide/assets/144009698/2c4db67e-e411-4b48-bcf2-1ac37c33a48e">
 
 > Content and images
+
 Bij Funda onderscheiden ze vier typen fotografie: menselijke interactie, echte situaties, hoek van perspectief en abstractie. De sfeer van de fotografie wordt gekenmerkt door een warme, open en uitnodigende uitstraling.
+
+> Hoe te gebruiken:
 
 * Fotografie en beelden zijn ondersteunend en dragen bij aan het merkgevoel. Past het beeld goed bij (een of meerdere) onze merkwaarden (behulpzaam, betrouwbaar, transparant en gedreven)?
 * Denk daarom goed na bij een beeldkeuze wat moet zeggen of bijdraagt aan de gebruikerservaring. Moet het beeld bijvoorbeeld een bepaalde emotie opwekken of juist het onderwerp verduidelijken? 
