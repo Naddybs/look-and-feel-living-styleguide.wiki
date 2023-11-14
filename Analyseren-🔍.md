@@ -49,9 +49,9 @@ Het enige punt van aandacht dat ik zou willen benadrukken, is `de toegankelijkhe
 Iconen zijn kleine afbeeldingen die de gebruiker snel laten begrijpen wat een bepaald element doet. Het maakt de website gebruiksvriendelijker en zorgt voor een duidelijke navigatie. De iconen die worden gebruikt passen bij de stijl en typografie van Funda en worden consistent toegepast.
 
 ### Media, Content images, Typography
-<img width="880" alt="Schermafbeelding 2023-11-14 om 22 11 33" src="https://github.com/Naddybs/look-and-feel-living-styleguide/assets/144009698/d9365177-726f-4e92-95a0-44d99544ccea">
-<img width="881" alt="Schermafbeelding 2023-11-14 om 22 45 11" src="https://github.com/Naddybs/look-and-feel-living-styleguide/assets/144009698/f1431527-60b9-4d04-a5ec-4ca38c42c649">
-<img width="685" alt="Schermafbeelding 2023-11-14 om 22 45 47" src="https://github.com/Naddybs/look-and-feel-living-styleguide/assets/144009698/e0721dcf-bd92-4bae-8ff0-4b900202b1c4">
+<img width="600" alt="Schermafbeelding 2023-11-14 om 22 11 33" src="https://github.com/Naddybs/look-and-feel-living-styleguide/assets/144009698/d9365177-726f-4e92-95a0-44d99544ccea">
+<img width="650" alt="Schermafbeelding 2023-11-14 om 22 45 11" src="https://github.com/Naddybs/look-and-feel-living-styleguide/assets/144009698/f1431527-60b9-4d04-a5ec-4ca38c42c649">
+<img width="600" alt="Schermafbeelding 2023-11-14 om 22 45 47" src="https://github.com/Naddybs/look-and-feel-living-styleguide/assets/144009698/e0721dcf-bd92-4bae-8ff0-4b900202b1c4">
 
 
 
