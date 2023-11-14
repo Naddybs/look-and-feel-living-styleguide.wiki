@@ -119,7 +119,7 @@ Funda heeft 4 soorten logo's waardoor de gebruiker weet waar hij zich bevindt:
 Forms zijn invulvelden, buttons zijn klikbare elementen, en tables zijn tabellen met informatie. Forms, buttons en tables vergemakkelijken interactie en informatie-uitwisseling tussen gebruiker en website. Ze moeten consistent zijn in stijl en gebruiksvriendelijk zijn.
 
 > Buttons
-<img width="869" alt="Schermafbeelding 2023-11-15 om 00 04 28" src="https://github.com/Naddybs/look-and-feel-living-styleguide/assets/144009698/12d03358-b20d-4d25-8cbd-4ec61152470a">
+<img width="600" alt="Schermafbeelding 2023-11-15 om 00 04 28" src="https://github.com/Naddybs/look-and-feel-living-styleguide/assets/144009698/12d03358-b20d-4d25-8cbd-4ec61152470a">
 
 
 Binnen Funda's huisstijl wordt opmerkelijke aandacht besteed aan de `consistentie van kleurgebruik`, zelfs in de kleinste details, zoals knoppen. De kleuren die worden toegepast op de knoppen zijn niet alleen visueel aantrekkelijk, maar dienen ook een `strategisch doel`, vooral gericht op `specifieke doelgroepen`. 
@@ -132,6 +132,49 @@ het doordachte gebruik van huisstijlkleuren op knoppen dient dus niet alleen voo
 > Forms
 
 <img width="600" alt="Schermafbeelding 2023-11-15 om 00 19 17" src="https://github.com/Naddybs/look-and-feel-living-styleguide/assets/144009698/311f763f-b0c1-4c0c-bdac-be26fbfcdf85">
+
+Ook hier blijkt Funda `consistent` te zijn met het gebruik van `huisstijlkleuren` in formulieren. Het gebruik van oranje, blauw en wit is niet willekeurig, maar afgestemd op de `specifieke doelstellingen en doelgroepen` van de formulieren. Er is een `overzichtelijke `indeling van formulieren, elke stap is duidelijk met `gebruiksvriendelijke` labels en instructies om de gebruiker te begeleiden.
+
+> Tables
+
+<img width="600" alt="Schermafbeelding 2023-11-15 om 00 30 10" src="https://github.com/Naddybs/look-and-feel-living-styleguide/assets/144009698/11609027-8997-4994-b36c-a00abc89e936">
+
+Binnen Funda's ontwerp valt op dat het gebruik van tabellen `beperk`t is. Funda kiest eerder voor `eenvoud en minimalisme`, waarbij informatie vaak op een gestructureerde en overzichtelijke manier wordt gepresenteerd zonder het gebruik van tabellen.
+
+### Compositions and hierarchy
+
+<img width="873" alt="Schermafbeelding 2023-11-15 om 00 38 03" src="https://github.com/Naddybs/look-and-feel-living-styleguide/assets/144009698/7c2c432c-c8d6-471e-a5ca-62e55a5e8950">
+
+
+> Compositie
+
+Bij `compositie` worden verschillende `visuele elementen`, zoals logo's, kleuren, tekst, grafische vormen, beelden en iconen, `gecombineerd` om een mooi geheel te vormen. Het gaat erom om elementen op een pagina of scherm netjes te ordenen, zodat het er `mooi uitziet` en alles goed bij elkaar past.
+
+> Hiërarchie 
+
+Hiërarchie gaat over het ordenen van elementen op basis van hun belangrijkheid. Dit kan betrekking hebben op de **grootte**, **kleur**, **positie** en **stijl** van elementen. Door hiërarchie toe te passen, leidt het oog van de kijker op een natuurlijke manier door de informatie, waardoor de belangrijkste boodschappen opvallen.
+
+Deze principes van compositie en hiërarchie komen samen in de vorm van layouts.
+
+<img width="400" alt="Schermafbeelding 2023-11-15 om 00 42 43" src="https://github.com/Naddybs/look-and-feel-living-styleguide/assets/144009698/7da9b187-08d8-4828-8e8d-fbb01eeb3496">
+
+* **Logo:** In informatieve dingen kan het logo klein in de hoek staan, terwijl het in inspirerende dingen of promotie juist meer opvalt.
+* **Tekst:** Grote koppen maken het makkelijk om snel de belangrijkste boodschap te begrijpen. Door tekst van groot naar klein te gebruiken, ontstaat er een duidelijke volgorde van belangrijkheid.
+* **Kleur:** Achtergrondkleur kan verschillende soorten informatie of doelen onderscheiden, waardoor het overzichtelijk wordt.
+* **Grafische vormen:** Gebruik vormen, zoals lijnen, om delen van de inhoud te scheiden, bijvoorbeeld tussen een grote kop en de tekst eronder.
+* **Beelden:** Gebruik beelden; groot als inspiratie belangrijk is, of subtiel als je meer nadruk op informatie wilt leggen, zoals een afbeelding in een cirkel.
+
+<img width="826" alt="Schermafbeelding 2023-11-15 om 00 48 05" src="https://github.com/Naddybs/look-and-feel-living-styleguide/assets/144009698/b2b116b9-6e97-4157-907d-7d2836900421">
+
+### Navigation
+
+Navigatie omvat de menu's en links waarmee gebruikers door de website kunnen bewegen. Een goede navigatie maakt het voor gebruikers eenvoudig om de gewenste informatie te vinden. De navigatie moet duidelijk, consistent en gemakkelijk te gebruiken zijn.
+
+Bij Funda is de navigatie als een wegwijzer op de website. Het menu is ontworpen zodat je gemakkelijk kunt vinden wat je zoekt. 
+
+
+
+
 
 
 
