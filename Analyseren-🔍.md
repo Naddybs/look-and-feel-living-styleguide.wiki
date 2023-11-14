@@ -30,8 +30,10 @@ Een `interface inventory` is als een soort basis voor het ontwerpen van een webs
 ### Colors
 <img width="909" alt="Schermafbeelding 2023-11-14 om 20 24 09" src="https://github.com/Naddybs/look-and-feel-living-styleguide/assets/144009698/c89d86ec-6adb-42da-9fc2-98c8f0721cb6">
 
-> Kleuren zijn de visuele elementen die sfeer en herkenbaarheid toevoegen. Een goede huisstijl kleur is herkenbaar, past bij de identiteit van Funda en zorgt voor een leesbare en aantrekkelijke interface.
+`Kleuren zijn de visuele elementen die sfeer en herkenbaarheid toevoegen. Een goede huisstijl kleur is herkenbaar, past bij de identiteit van Funda en zorgt voor een leesbare en aantrekkelijke interface. Funda's huisstijl kenmerkt zich door een consistente toepassing van kleuren, met name oranje, bruin, blauw en wit. Deze kleuren worden doelbewust gebruikt in verschillende elementen van de interface om een herkenbare en samenhangende visuele identiteit te creëren. `
 
+`Het enige punt van aandacht dat ik zou willen benadrukken, is de toegankelijkheid van kleurcontrasten. Het is belangrijk ervoor te zorgen dat de kleurcombinaties voldoen aan de richtlijnen voor toegankelijkheid, zodat de informatie voor alle gebruikers goed zichtbaar en leesbaar is. `
+> Kleurgebruik Funda
 <img width="200" alt="Schermafbeelding 2023-11-14 om 20 32 28" src="https://github.com/Naddybs/look-and-feel-living-styleguide/assets/144009698/c0a52245-3c7c-4653-a292-52315f520f8d">
 <img width="192" alt="Schermafbeelding 2023-11-14 om 20 32 54" src="https://github.com/Naddybs/look-and-feel-living-styleguide/assets/144009698/f391b72b-02f5-4274-b4a8-ea5bdbe8918d">
 <img width="200" alt="Schermafbeelding 2023-11-14 om 20 33 18" src="https://github.com/Naddybs/look-and-feel-living-styleguide/assets/144009698/0d82d78e-68c9-4ff4-9270-8a3079027db4">
