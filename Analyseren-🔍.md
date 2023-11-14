@@ -1,7 +1,7 @@
 ## Interface inventory
 
 ### Inleiding
-Welkom bij deze wiki, waarin ik tijdens de analysefase de Interface Inventory beschrijf die ik samen met mijn groepje heb gemaakt voor het redesign van Funda, zoals gevraagd door onze opdrachtgever. De Interface Inventory helpt om een gestructureerd overzicht te krijgen van de huisstijlelementen die zullen worden toegepast. Hierbij hebben wij de volgende elementen onderverdeeld:
+Tijdens de analysefase beschrijf ik de Interface Inventory die ik samen met mijn groepje heb gemaakt voor ons project bij Funda. De Interface Inventory creëert een gestructureerd overzicht van de huisstijl elementen die zullen worden toegepast. Hierbij hebben wij de volgende elementen onderverdeeld:
 > * Colors
 > * Icons
 > * Compositions and Hierarchy 
