@@ -92,8 +92,46 @@ Media omvat bewegend beeld waarbij het gaat om zowel herkenbare animaties op de 
 
 <img width="789" alt="Schermafbeelding 2023-11-14 om 23 40 20" src="https://github.com/Naddybs/look-and-feel-living-styleguide/assets/144009698/b05ff640-7fa8-4a77-ab15-9c2a9c617a91">
 
+### Logo's
+
+Het logo is het herkenbare beeldmerk van Funda, het is het gezicht van Funda en draagt bij aan de merkidentiteit. Het logo moet consistent worden toegepast en duidelijk zichtbaar zijn op alle pagina's.
+
+<img width="600" alt="Schermafbeelding 2023-11-14 om 23 50 53" src="https://github.com/Naddybs/look-and-feel-living-styleguide/assets/144009698/39cc549a-9a8e-4779-b6fc-c0ffc423c9f9">
 
 
+Funda heeft 4 soorten logo's waardoor de gebruiker weet waar hij zich bevindt:
+* Funda wonen
+* Funda voor makelaars 
+* Funda in business 
+* funda desk
+
+`logo layout, wanneer gebruik je bepaalde logo's:`
+* Het logo met de `oranje rand` is het `primaire logo`, verwijzend naar `de oranje hoofdkleur van funda wonen`. Je gebruikt dit logo op een witte achtergrond.
+* Het logo met de `blauwe rand` gebruik je `alleen` bij een `oranje achtergrond`. Probeer het gebruik van dit logo op een niet-oranje achtergrond te vermijden.
+* Het mini logo is het logo voor de app
+* Het logo met de `blauwe rand en bruine letters` is het primaire logo, verwijzend naar de blauwe hoofdkleur voor `zakelijke gebruikers`. Je gebruikt dit logo op een witte achtergrond.
+* Als de primaire logo's niet ondersteund worden gebruik je het logo in zwart-wit. Dit is alleen toegestaan wanneer er geen andere opties mogelijk is
+
+<img width="650" alt="Schermafbeelding 2023-11-14 om 23 56 03" src="https://github.com/Naddybs/look-and-feel-living-styleguide/assets/144009698/b9b82995-616f-4cf1-b8c8-ec6c387a4a81">
+
+### Buttons, Forms, Tables
+
+Forms zijn invulvelden, buttons zijn klikbare elementen, en tables zijn tabellen met informatie. Forms, buttons en tables vergemakkelijken interactie en informatie-uitwisseling tussen gebruiker en website. Ze moeten consistent zijn in stijl en gebruiksvriendelijk zijn.
+
+> Buttons
+<img width="869" alt="Schermafbeelding 2023-11-15 om 00 04 28" src="https://github.com/Naddybs/look-and-feel-living-styleguide/assets/144009698/12d03358-b20d-4d25-8cbd-4ec61152470a">
+
+
+Binnen Funda's huisstijl wordt opmerkelijke aandacht besteed aan de `consistentie van kleurgebruik`, zelfs in de kleinste details, zoals knoppen. De kleuren die worden toegepast op de knoppen zijn niet alleen visueel aantrekkelijk, maar dienen ook een `strategisch doel`, vooral gericht op `specifieke doelgroepen`. 
+
+* **Oranje:** Voor gebruikers die op zoek zijn naar woninggerelateerde informatie. Het trekt niet alleen de aandacht van de gebruiker, maar het creëert ook een directe associatie met het hoofddoel van Funda: het vinden en verkopen van huizen. Het dient als visuele wegwijzer.
+* **Blauw** In tegenstelling tot de opvallende oranje kleur, wordt blauw vaak gebruikt voor knoppen binnen de zakelijke categorieën op Funda. Gebruikers die dus op zoek zijn naar zakelijke informatie, zullen eerder blauwe en witte knoppen tegenkomen. 
+ 
+het doordachte gebruik van huisstijlkleuren op knoppen dient dus niet alleen voor de visuele consistentie maar ook voor het sturen van de gebruikerservaring op een doelgerichte manier. 
+
+> Forms
+
+<img width="600" alt="Schermafbeelding 2023-11-15 om 00 19 17" src="https://github.com/Naddybs/look-and-feel-living-styleguide/assets/144009698/311f763f-b0c1-4c0c-bdac-be26fbfcdf85">
 
 
 
