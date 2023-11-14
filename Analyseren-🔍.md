@@ -78,7 +78,19 @@ Bij Funda onderscheiden ze vier typen fotografie: menselijke interactie, echte s
 
 <img width="600" alt="Schermafbeelding 2023-11-14 om 23 16 29" src="https://github.com/Naddybs/look-and-feel-living-styleguide/assets/144009698/80d14258-c77f-4fab-a7a0-77039914521d">
 
+
 > Media
+
+<img width="881" alt="Schermafbeelding 2023-11-14 om 22 45 11" src="https://github.com/Naddybs/look-and-feel-living-styleguide/assets/144009698/5285d5be-8512-40e2-8068-11e2b30a9b57">
+
+Media omvat bewegend beeld waarbij het gaat om zowel herkenbare animaties op de website, in banners, video en andere uitingen als een herkenbare stijl in video. De videoproducties van Funda hebben een `herkenbare stijl`. In de videoboodschap van Funda is er altijd een herkenbare warme sfeer aanwezig. De beelden zijn open, eerlijk en voelen niet opgezet. Eerlijke mensen met eerlijke emoties waarbij de `setting `altijd `herkenbare Nederlandse situaties` zijn. Waar nodig wordt het logo rechts- of linksboven klein in de hoek getoond als branding. Bij muziek en geluiden van een video moet goed gekeken worden naar het doel van de video.
+
+`Do's and Don'ts`
+
+<img width="789" alt="Schermafbeelding 2023-11-14 om 23 40 20" src="https://github.com/Naddybs/look-and-feel-living-styleguide/assets/144009698/b05ff640-7fa8-4a77-ab15-9c2a9c617a91">
+
+
+
 
 
 
