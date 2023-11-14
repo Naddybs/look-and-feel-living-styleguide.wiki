@@ -3,16 +3,16 @@
 ### Inleiding
 Welkom bij deze wiki, waarin ik tijdens de analysefase de Interface Inventory beschrijf die ik samen met mijn groepje heb gemaakt voor het redesign van Funda, zoals gevraagd door onze opdrachtgever. De Interface Inventory helpt om een gestructureerd overzicht te krijgen van de huisstijlelementen die zullen worden toegepast. Hierbij hebben wij de volgende elementen onderverdeeld:
 > * Colors
-* Icons
-* Compositions and Hierarchy 
-* Logos
-* Navigation
-* Forms
-* Buttons
-* Tables
-* Media
-* Content Images
-* Typography
+> * Icons
+> * Compositions and Hierarchy 
+> * Logos
+> * Navigation
+> * Forms
+> * Buttons
+> * Tables
+> * Media
+> * Content Images
+> * Typography
 
 
 
