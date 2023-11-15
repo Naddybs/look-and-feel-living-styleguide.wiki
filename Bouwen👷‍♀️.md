@@ -14,3 +14,15 @@ Deze site is gemaakt door gebruik te maken van html, css en javascript. Per onde
 ### Javascript 
 
 Vervolgens zullen de aparte onderdelen binnen de styleguide nader uitgelegd worden (ook weer aan de hand van codevoorbeelden).
+
+Colors
+Icons
+Compositions and Hierarchy
+Logos
+Navigation
+Forms
+Buttons
+Tables
+Media
+Content Images
+Typography
