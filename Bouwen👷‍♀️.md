@@ -14,7 +14,7 @@ Hier komt op het einde een uitleg met codevoorbeeld, want de site is nog niet kl
  
 ### Javascript 
 
-## Onderdelen
+## Onderdelen binnen styleguide
 Vervolgens zullen de aparte onderdelen binnen de styleguide nader uitgelegd worden (ook weer aan de hand van codevoorbeelden).
 
 ### Colors
