@@ -17,12 +17,12 @@ Hier komt op het einde een uitleg met codevoorbeeld, want de site is nog niet kl
 ## Onderdelen binnen styleguide
 Vervolgens zullen de aparte onderdelen binnen de styleguide nader uitgelegd worden (ook weer aan de hand van codevoorbeelden).
 
-### Colors
-### Icons
+### Colors (Nadira)
+### Icons (Riley)
 ### Compositions and Hierarchy (Sascha)
 ### Logos (Jasper)
 ### Navigation (Nadira)
 ### Forms, buttons, tables (Jasper)
-### Media
-### Content Images
+### Media (Riley)
+### Content Images (?)
 ### Typography (Sascha)
