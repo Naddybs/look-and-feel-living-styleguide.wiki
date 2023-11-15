@@ -1,1 +1,1 @@
-.
+Om een goede website te maken in de gewenste huisstijl is het nodig dat alle codeurs een duidelijke handleiding hebben waarin staat wat er van hen verwacht wordt. Dit wordt ook wel een 'living styleguide' genoemd. 
