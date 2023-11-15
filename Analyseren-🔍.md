@@ -168,11 +168,17 @@ Deze principes van compositie en hiërarchie komen samen in de vorm van layouts.
 
 ### Navigation
 
+<img width="876" alt="Schermafbeelding 2023-11-15 om 00 54 17" src="https://github.com/Naddybs/look-and-feel-living-styleguide/assets/144009698/6f42de6d-b2c3-44ec-94f5-9a5e72b0cbe5">
+
 Navigatie omvat de menu's en links waarmee gebruikers door de website kunnen bewegen. Een goede navigatie maakt het voor gebruikers eenvoudig om de gewenste informatie te vinden. De navigatie moet duidelijk, consistent en gemakkelijk te gebruiken zijn.
 
 Bij Funda is de navigatie als een wegwijzer op de website. Het menu is ontworpen zodat je gemakkelijk kunt vinden wat je zoekt. 
 
+* Funda's bovenste navigationbar, fungeert als een digitale wegwijzer. Hier vind je belangrijke links zoals 'Koop', 'Huur', 'Verkoop je huis', en meer. Het maakt het voor gebruikers gemakkelijk om te navigeren en direct te vinden wat ze zoeken.
+* de footer, bevat handige links die consistent zijn met de algemene navigatie. Hier vind je vaak links naar veelgestelde vragen, contactinformatie en andere nuttige bronnen. Het doel is om gebruikers, zelfs als ze naar beneden scrollen, gemakkelijk toegang te geven tot belangrijke informatie.
+* Funda zet ook sociale media links in de navigatie, in de footer. Dit maakt het eenvoudig voor gebruikers om het merk op andere platforms te volgen, wat de betrokkenheid vergroot.
 
+Tabs en breadcrumbs dragen bij aan een gestructureerde gebruikerservaring. Tabs worden vaak gebruikt om tussen verschillende secties of functies te schakelen, terwijl breadcrumbs laten zien waar je je bevindt binnen de site. Dit helpt gebruikers om hun locatie te begrijpen en terug te navigeren als dat nodig is.
 
 
 
