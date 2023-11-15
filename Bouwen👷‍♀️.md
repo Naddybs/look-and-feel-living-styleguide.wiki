@@ -8,21 +8,21 @@ Zie hier de url van de site:
 Deze site is gemaakt door gebruik te maken van html, css en javascript. Per onderdeel zal beschreven worden aan de hand van codevoorbeelden wat er precies is gedaan om de site te laten werken.
 
 ### Html
+Hier komt op het einde een uitleg met codevoorbeeld, want de site is nog niet klaar.
 
 ### Css
  
 ### Javascript 
 
+## Onderdelen
 Vervolgens zullen de aparte onderdelen binnen de styleguide nader uitgelegd worden (ook weer aan de hand van codevoorbeelden).
 
 ### Colors
 ### Icons
-### Compositions and Hierarchy
-### Logos
-### Navigation
-### Forms
-### Buttons
-### Tables
+### Compositions and Hierarchy (Sascha)
+### Logos (Jasper)
+### Navigation (Nadira)
+### Forms, buttons, tables (Jasper)
 ### Media
 ### Content Images
-### Typography
+### Typography (Sascha)
