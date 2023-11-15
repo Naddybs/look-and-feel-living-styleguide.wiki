@@ -1,4 +1,4 @@
-## Interface inventory
+#  Interface inventory
 
 ### Inleiding
 Tijdens de analysefase beschrijf ik de Interface Inventory die ik samen met mijn groepje heb gemaakt voor ons project bij Funda. De Interface Inventory creëert een gestructureerd overzicht van de huisstijl elementen die zullen worden toegepast. Hierbij hebben wij de volgende elementen onderverdeeld:
@@ -25,7 +25,7 @@ Een `interface inventory` is als een soort basis voor het ontwerpen van een webs
 
 <img width="1142" alt="Schermafbeelding 2023-11-14 om 20 13 52" src="https://github.com/Naddybs/look-and-feel-living-styleguide/assets/144009698/bb9b5406-2b2f-411a-a0ee-0cdb4ee14f09">
 
-> Interface inventory onderdelen
+## Interface inventory onderdelen
 
 ### Colors
 <img width="909" alt="Schermafbeelding 2023-11-14 om 20 24 09" src="https://github.com/Naddybs/look-and-feel-living-styleguide/assets/144009698/c89d86ec-6adb-42da-9fc2-98c8f0721cb6">
