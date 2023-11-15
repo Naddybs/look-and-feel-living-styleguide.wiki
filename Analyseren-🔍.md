@@ -27,7 +27,7 @@ Een `interface inventory` is als een soort basis voor het ontwerpen van een webs
 
 ## Interface inventory onderdelen
 
-### Colors
+### Colors 🌈
 <img width="909" alt="Schermafbeelding 2023-11-14 om 20 24 09" src="https://github.com/Naddybs/look-and-feel-living-styleguide/assets/144009698/c89d86ec-6adb-42da-9fc2-98c8f0721cb6">
 
 Kleuren zijn de visuele elementen die sfeer en `herkenbaarheid` toevoegen. Een goede huisstijl kleur is herkenbaar, past bij de identiteit van Funda en zorgt voor een leesbare en aantrekkelijke interface. `Funda's huisstijl kenmerkt zich door een consistente toepassing van kleuren`, met name oranje, bruin, blauw en wit. Deze kleuren worden doelbewust gebruikt in verschillende elementen van de interface om een herkenbare en samenhangende visuele identiteit te creëren. 
@@ -43,12 +43,12 @@ Het enige punt van aandacht dat ik zou willen benadrukken, is `de toegankelijkhe
 <img width="200" alt="Schermafbeelding 2023-11-14 om 20 33 55" src="https://github.com/Naddybs/look-and-feel-living-styleguide/assets/144009698/220758b8-9b50-40cf-883d-6e5a766922f8">
 <img width="200" alt="Schermafbeelding 2023-11-14 om 20 34 15" src="https://github.com/Naddybs/look-and-feel-living-styleguide/assets/144009698/cc62a480-eb29-46e7-bd3c-842c3c7dadd0">
 
-### Icons
+### Icons 💟
 <img width="879" alt="Schermafbeelding 2023-11-14 om 20 48 27" src="https://github.com/Naddybs/look-and-feel-living-styleguide/assets/144009698/76593f14-6b55-405f-b554-3d999fd7c315">
 
 Iconen zijn kleine afbeeldingen die de gebruiker snel laten begrijpen wat een bepaald element doet. Het maakt de website gebruiksvriendelijker en zorgt voor een duidelijke navigatie. De iconen die worden gebruikt passen bij de stijl en typografie van Funda en worden consistent toegepast.
 
-### Media, Content images, Typography
+### Media, Content images, Typography 🅰️
 Media omvat alle visuele en auditieve elementen, content images zijn afbeeldingen die inhoud ondersteunen, en typography gaat overlettertypes. Media en afbeeldingen trekken de aandacht, terwijl typography de leesbaarheid en uitstraling beïnvloedt.
 Media moet relevant zijn, afbeeldingen moeten de boodschap ondersteunen, en typography moet leesbaar en passend zijn.
 
@@ -92,7 +92,7 @@ Media omvat bewegend beeld waarbij het gaat om zowel herkenbare animaties op de 
 
 <img width="789" alt="Schermafbeelding 2023-11-14 om 23 40 20" src="https://github.com/Naddybs/look-and-feel-living-styleguide/assets/144009698/b05ff640-7fa8-4a77-ab15-9c2a9c617a91">
 
-### Logo's
+### Logo's 🔆
 
 Het logo is het herkenbare beeldmerk van Funda, het is het gezicht van Funda en draagt bij aan de merkidentiteit. Het logo moet consistent worden toegepast en duidelijk zichtbaar zijn op alle pagina's.
 
@@ -114,7 +114,7 @@ Funda heeft 4 soorten logo's waardoor de gebruiker weet waar hij zich bevindt:
 
 <img width="650" alt="Schermafbeelding 2023-11-14 om 23 56 03" src="https://github.com/Naddybs/look-and-feel-living-styleguide/assets/144009698/b9b82995-616f-4cf1-b8c8-ec6c387a4a81">
 
-### Buttons, Forms, Tables
+### Buttons, Forms, Tables 📃
 
 Forms zijn invulvelden, buttons zijn klikbare elementen, en tables zijn tabellen met informatie. Forms, buttons en tables vergemakkelijken interactie en informatie-uitwisseling tussen gebruiker en website. Ze moeten consistent zijn in stijl en gebruiksvriendelijk zijn.
 
@@ -141,7 +141,7 @@ Ook hier blijkt Funda `consistent` te zijn met het gebruik van `huisstijlkleuren
 
 Binnen Funda's ontwerp valt op dat het gebruik van tabellen `beperk`t is. Funda kiest eerder voor `eenvoud en minimalisme`, waarbij informatie vaak op een gestructureerde en overzichtelijke manier wordt gepresenteerd zonder het gebruik van tabellen.
 
-### Compositions and hierarchy
+### Compositions and hierarchy 🖼
 
 <img width="873" alt="Schermafbeelding 2023-11-15 om 00 38 03" src="https://github.com/Naddybs/look-and-feel-living-styleguide/assets/144009698/7c2c432c-c8d6-471e-a5ca-62e55a5e8950">
 
@@ -166,21 +166,22 @@ Deze principes van compositie en hiërarchie komen samen in de vorm van layouts.
 
 <img width="826" alt="Schermafbeelding 2023-11-15 om 00 48 05" src="https://github.com/Naddybs/look-and-feel-living-styleguide/assets/144009698/b2b116b9-6e97-4157-907d-7d2836900421">
 
-### Navigation
+### Navigation 🧭
 
 <img width="876" alt="Schermafbeelding 2023-11-15 om 00 54 17" src="https://github.com/Naddybs/look-and-feel-living-styleguide/assets/144009698/6f42de6d-b2c3-44ec-94f5-9a5e72b0cbe5">
 
-Navigatie omvat de menu's en links waarmee gebruikers door de website kunnen bewegen. Een goede navigatie maakt het voor gebruikers eenvoudig om de gewenste informatie te vinden. De navigatie moet duidelijk, consistent en gemakkelijk te gebruiken zijn.
+**Navigatie** omvat de menu's en links waarmee gebruikers door de website kunnen bewegen. Een goede navigatie maakt het voor gebruikers eenvoudig om de gewenste `informatie te vinden`. De navigatie moet duidelijk, consistent en gemakkelijk te gebruiken zijn.
 
-Bij Funda is de navigatie als een wegwijzer op de website. Het menu is ontworpen zodat je gemakkelijk kunt vinden wat je zoekt. 
+Bij Funda is de navigatie als een `wegwijzer `op de website. Het menu is ontworpen zodat je gemakkelijk kunt vinden wat je zoekt. 
 
-* Funda's bovenste navigationbar, fungeert als een digitale wegwijzer. Hier vind je belangrijke links zoals 'Koop', 'Huur', 'Verkoop je huis', en meer. Het maakt het voor gebruikers gemakkelijk om te navigeren en direct te vinden wat ze zoeken.
-* de footer, bevat handige links die consistent zijn met de algemene navigatie. Hier vind je vaak links naar veelgestelde vragen, contactinformatie en andere nuttige bronnen. Het doel is om gebruikers, zelfs als ze naar beneden scrollen, gemakkelijk toegang te geven tot belangrijke informatie.
-* Funda zet ook sociale media links in de navigatie, in de footer. Dit maakt het eenvoudig voor gebruikers om het merk op andere platforms te volgen, wat de betrokkenheid vergroot.
+* Funda's bovenste **navigationbar**, fungeert als een digitale wegwijzer. Hier vind je belangrijke links zoals 'Koop', 'Huur', 'Verkoop je huis', en meer. Het maakt het voor gebruikers `gemakkelijk om te navigeren `en direct te vinden wat ze zoeken.
+* de **footer**, bevat handige links die consistent zijn met de algemene navigatie. Hier vind je vaak links naar veelgestelde vragen, contactinformatie en andere `nuttige bronnen`. Het doel is om gebruikers, zelfs als ze naar beneden scrollen, gemakkelijk toegang te geven tot belangrijke informatie.
+* Funda zet ook **sociale media** links in de navigatie, in de footer. Dit maakt het eenvoudig voor gebruikers om het merk op andere platforms te volgen, wat de `betrokkenheid` vergroot.
 
-Tabs en breadcrumbs dragen bij aan een gestructureerde gebruikerservaring. Tabs worden vaak gebruikt om tussen verschillende secties of functies te schakelen, terwijl breadcrumbs laten zien waar je je bevindt binnen de site. Dit helpt gebruikers om hun locatie te begrijpen en terug te navigeren als dat nodig is.
+**Tabs** en **breadcrumbs** dragen bij aan een `gestructureerde gebruikerservaring`. **Tabs** worden vaak gebruikt om tussen verschillende secties of functies te `schakelen`, terwijl **breadcrumbs** laten zien `waar je je bevindt` binnen de site. Dit helpt gebruikers om hun `locatie te begrijpen` en terug te navigeren als dat nodig is.
 
-
+### Conclusie 💁‍♀️
+Een goede huisstijl van een website voldoet aan de eisen van herkenbaarheid, consistentie en gebruiksvriendelijkheid. De Interface Inventory helpt ons om al deze elementen op een gestructureerde manier in kaart te brengen.
 
 
 
