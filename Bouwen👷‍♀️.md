@@ -7,8 +7,10 @@ Zie hier de url van de site:
 
 Deze site is gemaakt door gebruik te maken van html, css en javascript. Per onderdeel zal beschreven worden aan de hand van codevoorbeelden wat er precies is gedaan om de site te laten werken.
 
-### html
+### Html
 
-### css
+### Css
  
 ### Javascript 
+
+Vervolgens zullen de aparte onderdelen binnen de styleguide nader uitgelegd worden (ook weer aan de hand van codevoorbeelden).
