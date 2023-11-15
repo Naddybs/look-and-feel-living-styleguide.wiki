@@ -3,3 +3,4 @@ Om een goede website te maken in de gewenste huisstijl is het nodig dat alle cod
 Voor het invullen en maken van de site hebben we de taken verdeeld. Iedereen wist wat er van hen verwacht werd en iedereen kon dus aan de slag. 
 
 Zie hier de url van de site: https://github.com/Naddybs/look-and-feel-living-styleguide.git
+file:///C:/Users/sasch/OneDrive/Documenten/GitHub/look-and-feel-living-styleguide/index.html
