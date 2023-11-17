@@ -1,15 +1,25 @@
 ##  Samenwerking algemeen
 yuh
 ### Hoe waren de taken verdeeld?
-Sammy:
 
-Sascha:
+Voorbeeld van wat je kan toevoegen in jouw stukje:
 
-Riley:
+- Permalink toevoegen
+- Uitleggen wat ik gedaan heb aan de hand van deze code
+- Uitleggen wat mijn taak en opdracht was
 
-Nadira:
+#### Sammy:
 
-Jasper:
+#### Sascha:
+- Permalink toevoegen
+- Uitleggen wat ik gedaan heb aan de hand van deze code
+- Uitleggen wat mijn taak en opdracht was
+
+#### Riley:
+
+#### Nadira:
+
+#### Jasper:
 
 ### Wat werd er gedaan als een taak af was?
 
