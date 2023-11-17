@@ -1,4 +1,4 @@
-##  Samenwerking
+##  Samenwerking analyseerfase
 yuh
 ### Hoe waren de taken verdeeld?
 Sammy:
