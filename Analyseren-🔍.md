@@ -66,6 +66,61 @@ Bij Funda is het lettertype `Proxima Nova` één van de belangrijkste huisstijl 
 
 <img width="600" alt="Schermafbeelding 2023-11-14 om 22 53 45" src="https://github.com/Naddybs/look-and-feel-living-styleguide/assets/144009698/2c4db67e-e411-4b48-bcf2-1ac37c33a48e">
 
+#### Headings: headings, titels, subtitles, ...
+
+![Headings](https://i.imgur.com/3KkEiam.png)
+
+##### Wat valt je op?
+Er worden door de styleguide van Funda al een aardig aantal goede voorbeelden laten zien met hoe zij met hun headings omgaan. Zo laten ze ook variaties zien van hoe je een heading met een subtitel kan gebruiken.
+
+Samengevat
+* Voor `h1`, `h2` & `h3` elementen wordt een `font-weight:600` gebruikt, dus dat staat gelijk aan semi bold font. 
+  * Daarnaast staat er ook een groote van de headings bij. `h1` staat een grootte van 180 pt. Dan is `h2` 108 pt, aangezien het 3/5 deel is van 180 pt. Tot slot `h3`, die staat op 2/5 van `h1`. Dan kom je uit op 72 pt.
+
+    * `h1` is dus `180pt` groot.
+    * `h2` is `108pt` groot.
+    * En `h3` is `72pt` groot.
+
+Dit is echter voor drukwerk het geval. Ik heb het onderzocht en zo bleek dat het `h2` element 1.75 rem wordt gebruikt. Als je de verhoudingen aanhoudt van de headings voor het drukwerk, zou het dus als volgt werken.
+
+![grootte tekst ](https://i.imgur.com/Z9WIhUs.png)
+
+* `h1` is `3 rem`
+* `h2` is `1.75 rem`
+* `h3` is `1.2 rem`
+
+Dit is dan alleen voor `@media screen and (min-width: 1020px)`, want voor onder de 1020px is het `h2` element 1.25rem.
+
+* `h1` is `2.1 rem`
+* `h2` is `1.25 rem`
+* `h3` is `0.8 rem`
+
+
+* Er word gevariaeerd met een subkop, er worden namelijk verschillende kleuren gebruikt die binnen de huisstijl vallen. In het voorbeeld zie je kleuren als oranje en grijs, maar er zijn waarschijnlijk meer combinaties mogelijk.
+* Er worden geen `text-transform:uppercase;` teksten gebruikt.
+
+#### Text elements: paragraphs, blockquotes, ...
+
+![text elementen](https://i.imgur.com/QBwTAZN.png)
+
+##### Wat valt je op?
+* Er worden verschillende vormen omheen vormgegeven als lijnen en blokken.
+  * Deze vormen hebben geen borden en hebben dus strakke hoeken.
+* De teksten worden soms in andere kleuren (met voorkeur aan de primaire selectie) vormgegeven. Maar er word dus vaak gespeeld met de oranje en zwarte/bruine tinten in de huisstijl. 
+* Afbeeldingen & kleuren worden als kader gebruikt in quotes/teksten
+* Bij een quote/vraag worden er ook " elementen gebruikt, deze worden verder niet met een alternatieve stijl vormgegeven. 
+
+
+#### Lists: bulleted, numbered, definition, ...
+
+![bullet list van Funda](https://i.imgur.com/FdZvejS.png)
+
+##### Wat valt je op?
+*  Er wordt bij nadrukking een bold element gebruikt. Waarschijnlijk `font-weight:600`. Wat eerder ook is gebruikt bij de headers, deze hebben namelijk dezelfde dikte lijkt het.
+
+
+
+
 > Content and images
 
 Bij Funda onderscheiden ze vier typen fotografie: menselijke interactie, echte situaties, hoek van perspectief en abstractie. De sfeer van de fotografie wordt gekenmerkt door een warme, open en uitnodigende uitstraling.
