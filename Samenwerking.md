@@ -12,6 +12,7 @@ Er waren uitdagingen met initatiefneming, wat leidde tot een dubbele aanpak van 
 Ik ben gestart aan de wiki en daarbij heb ik de living styleguide grondig geanalyseerd. Waarna ik helaas afwezig was wegens prive-redenen.
 
 ### Sascha:
+Allereerst  wilde ik graag begrijpen wat de opdracht precies inhield. Ik las daarom goed de instructies door waarna ik aan de slag ging met het verzamelen van elementen voor de interface inventory. Dit deden we dus op individueel gebied in een gezamenlijk project. Je koos natuurlijk gezien in het miro bord eigenlijk je eigen onderdeel en hier ging je elementen voor verzamelen. Ik richtte mij vooral op de media aspecten en de logo's. Daarnaast voegde ik hier en daar andere elementen toe. 
 
 ### Riley:
 
