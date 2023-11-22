@@ -16,8 +16,8 @@ Ik ben gestart aan de wiki, daarbij heb ik de living styleguide grondig geanalys
 ### Riley:
 
 ### <details><summary>Nadira:</summary>
-Ik richtte mij eerst individueel op de interface inventory, omdat ik niet door had dat dit in groepsverband moest. Ook Sammy had hier al aan gewerkt dus hebben wij ons werk gecombineerd. Dit zette uiteindelijk toch wel een basis voor ons groepje om de living styleguide in code op te zetten. Mijn rol was gericht op het kleurencomponent, waarbij ik de huisstijlkleuren en hun toepassing bij typografie presenteerde, met bijgevoegde code snippets. Mijn taak omvatten ook het starten van de navigatie, hoewel dit nog niet is voltooid. Ik nam initatief door regelmatig app contact te houden met het team om te kijken of alles is gelukt, te laten weten waar ik mee bezig was en om te kijken hoe ver iedereen was.
-</details>
+Ik richtte mij eerst individueel op de interface inventory, omdat ik niet door had dat dit in groepsverband moest. Ook Sammy had hier al aan gewerkt dus hebben wij ons werk gecombineerd. Dit zette uiteindelijk toch wel een basis voor ons groepje om de living styleguide in code op te zetten. Mijn rol was gericht op het kleurencomponent, waarbij ik de huisstijlkleuren en hun toepassing bij typografie presenteerde, met bijgevoegde code snippets. Mijn taak omvatten ook het starten van de navigatie, hoewel dit nog niet is voltooid. Ik nam initatief door regelmatig app contact te houden met het team om te kijken of alles is gelukt, te laten weten waar ik mee bezig was en om te kijken hoe ver iedereen was.</details>
+
 ### Jasper:
 
 ## Wat werd er gedaan als een taak af was?
