@@ -6,18 +6,19 @@ Wij verzamelden alle onderdelen op een gezamenlijk miro bord. Er werden meerdere
 Bij het coderen was er echter wel een duidelijke verdeling van taken. Dit is ook erg prettig, zodat je niet ongewenst code aanpast van je medegroepsgenoten. Daarnaast helpt het ook met het mergen dat iedereen gewoon zijn of haar eigen stukje heeft gemaakt. Alle technische code aspecten worden uitgelegd in de bouwfase van deze wiki en de takenverdeling zal hieronder beschreven worden. 
 
 ## Hoe waren de taken verdeeld?
-Er waren uitdagingen met initatiefneming, wat leidde tot een dubbele aanpak van de interface inventory. Dit werd opgelost door ons werk te combineren. Tijdens school besprekingen verdeelden we eerlijk taken en richtte iedereen zich op 2 componenten. Om elkaars voortgang ook thuis bij te houden probeerden we via de app contact te houden en dit te bespreken.
+Er waren uitdagingen met initatiefneming, wat leidde tot een dubbele aanpak met betrekking tot het documenteren van de interface inventory. Dit werd opgelost door ons werk te combineren. Tijdens school besprekingen verdeelden we eerlijk taken en richtte iedereen zich op 2 componenten. Om elkaars voortgang ook thuis bij te houden probeerden we via de app contact te houden en dit te bespreken.
 
 ### Sammy:
 Ik ben gestart aan de wiki en daarbij heb ik de living styleguide grondig geanalyseerd. Waarna ik helaas afwezig was wegens prive-redenen.
 
 ### Sascha:
-Allereerst  wilde ik graag begrijpen wat de opdracht precies inhield. Ik las daarom goed de instructies door waarna ik aan de slag ging met het verzamelen van elementen voor de interface inventory. Dit deden we dus op individueel gebied in een gezamenlijk project. Je koos natuurlijk gezien in het miro bord eigenlijk je eigen onderdeel en hier ging je elementen voor verzamelen. Ik richtte mij vooral op de media aspecten en de logo's. Daarnaast voegde ik hier en daar andere elementen toe. 
+Allereerst  wilde ik graag begrijpen wat de opdracht precies inhield. Ik las daarom goed de instructies door waarna ik aan de slag ging met het verzamelen van elementen voor de interface inventory. Dit deden we dus op individueel gebied in een gezamenlijk project. Vantevoren had je dus niet perse een specifiek onderwerp waar je je op richtte, dus je koos binnen het miro bord eigenlijk je eigen onderdeel en hier ging je elementen voor verzamelen. Ik richtte mij vooral op de media aspecten en de logo's. Daarnaast voegde ik hier en daar andere elementen toe bij andere onderwerpen.
+Vervolgens werden de taken verdeeld voor de bouwfase. Ik werd ingedeeld op hierarchie en componenten en ik heb hier code voor gemaakt binnen de styleguide. Hoe ik deze code gemaakt heb, is te zien op de bouwpagina van de wiki. 
 
 ### Riley:
 
 ### Nadira:
-Ik richtte mij eerst individueel op het documenteren van de interface inventory, omdat ik niet door had dat dit in groepsverband moest. Ook Sammy had hier al aan gewerkt dus hebben wij ons werk gecombineerd. Dit zette uiteindelijk toch wel een basis voor ons groepje om de living styleguide in code op te zetten. Mijn rol was gericht op het kleurencomponent, waarbij ik de huisstijlkleuren en hun toepassing bij typografie presenteerde, met bijgevoegde code snippets. Mijn taak omvatten ook het starten van de navigatie, hoewel dit nog niet is voltooid. Ik nam initatief door regelmatig app contact te houden met het team om te kijken of alles is gelukt, te laten weten waar ik mee bezig was en om te kijken hoe ver iedereen was.</details>
+Ik richtte mij eerst individueel op het documenteren van de interface inventory, omdat ik niet door had dat dit in groepsverband moest. Ook Sammy had hier al aan gewerkt dus hebben wij ons werk gecombineerd. Dit zette uiteindelijk toch wel een basis voor ons groepje om de living styleguide in code op te zetten. Mijn rol was gericht op het kleurencomponent, waarbij ik de huisstijlkleuren en hun toepassing bij typografie presenteerde, met bijgevoegde code snippets. Mijn taak omvatten ook het starten van de navigatie, hoewel dit nog niet is voltooid. Ik nam initatief door regelmatig app contact te houden met het team om te kijken of alles is gelukt, te laten weten waar ik mee bezig was en om te kijken hoe ver iedereen was.
 
 ### Jasper:
 
