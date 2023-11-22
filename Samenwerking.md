@@ -6,7 +6,7 @@ Wij verzamelden alle onderdelen op een gezamenlijk miro bord. Er werden meerdere
 Bij het coderen was er echter wel een duidelijke verdeling van taken. Dit is ook erg prettig, zodat je niet ongewenst code aanpast van je medegroepsgenoten. Daarnaast helpt het ook met het mergen dat iedereen gewoon zijn of haar eigen stukje heeft gemaakt. Alle technische code aspecten worden uitgelegd in de bouwfase van deze wiki en de takenverdeling zal hieronder beschreven worden. 
 
 ## Hoe waren de taken verdeeld?
-Er waren uitdagingen met initatiefneming, wat leidde tot een dubbele aanpak met betrekking tot het documenteren van de interface inventory. Dit werd opgelost door ons werk te combineren. Tijdens school besprekingen verdeelden we eerlijk taken en richtte iedereen zich op 2 componenten. Om elkaars voortgang ook thuis bij te houden probeerden we via de app contact te houden en dit te bespreken.
+Er waren uitdagingen met initatiefneming, wat leidde tot een dubbele aanpak met betrekking tot het documenteren van de interface inventory. Dit werd opgelost door ons werk te combineren. Tijdens schoolbesprekingen verdeelden we eerlijk taken en richtte iedereen zich op 2 componenten. Om elkaars voortgang ook thuis bij te houden probeerden we via de app contact te houden en dit te bespreken.
 
 ### Sammy:
 Ik ben gestart aan de wiki en daarbij heb ik de living styleguide grondig geanalyseerd. Waarna ik helaas afwezig was wegens prive-redenen.
@@ -23,10 +23,10 @@ Ik richtte mij eerst individueel op het documenteren van de interface inventory,
 ### Jasper:
 
 ## Wat werd er gedaan als een taak af was?
-Er werd gedaan wat er moest gebeuren, waarna er niet veel reactie verder kwam. Verder probeerden we op app in contact te blijven om de voortgang van iedereen te bespreken.
+Wanneer er een taak af was bij het verzamelen van de interface inventory, keek je of er wellicht nog een onderwerp open was waar je elementen voor kon verzamelen. Het was dus een doorlopend proces waarbij je geen vaste taken per persoon had. Wij werkten er allemaal gelijktijdig aan, dus iedereen was even lang bezig met het verzamelen. Dit gold ook voor het maken van de living styleguide. Als iemand klaar was of iemand had tijd over, was er ruimte om elkaar te helpen. Het was niet zo dat als je klaar was met een taak dat je niet verder kon werken. Het is een grote styleguide, dus er was altijd wat te doen. Er werd dus gedaan wat er moest gebeuren en we probeerden op app in contact te blijven om de voortgang van iedereen te bespreken.
 
 ## Welke feedback hebben we gekregen en hoe hebben we dit verwerkt als groep?
-De ontvangen feedback omvatte aangewezen issues, die we van plan zijn mee te nemen en te verwerken in de volgende opdracht.
+De ontvangen feedback omvatte aangewezen issues, die we van plan zijn mee te nemen en te verwerken in de volgende opdracht. We hebben deze issues inmiddels 'geclosed' en geimplementeerd in de code. 
 
 https://github.com/Naddybs/look-and-feel-living-styleguide/issues 
 
