@@ -3,6 +3,8 @@ Over het algemeen verliep de samenwerking goed. Wij begonnen in de analyseerfase
 
 Wij verzamelden alle onderdelen op een gezamenlijk miro bord. Er werden meerdere vakjes gemaakt waarin iedereen al zijn bevindingen kon neerzetten. Eigenlijk was er niet echt een duidelijke verdeling met wat iedereen precies moest doen. Iedereen vulde gewoon op hetzelfde moment dingen in op het miro bord. Dit is misschien een goed feedbackpuntje voor de volgende keer; waarbij we wellicht een hele duidelijke verdeling maken zodat iedereen de kans krijgt om even veel in te brengen.
 
+Bij het coderen was er echter wel een duidelijke verdeling van taken. Dit is ook erg prettig, zodat je niet ongewenst code aanpast van je medegroepsgenoten. Daarnaast helpt het ook met het mergen dat iedereen gewoon zijn of haar eigen stukje heeft gemaakt. Alle technische code aspecten worden uitgelegd in de bouwfase van deze wiki en de takenverdeling zal hieronder beschreven worden. 
+
 ## Hoe waren de taken verdeeld?
 
 ### Sammy:
