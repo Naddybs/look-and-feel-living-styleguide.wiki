@@ -1,0 +1,1 @@
+Voor de ontwerpfase hebben we gekeken naar de wiki van de analyseerfase. Wij hebben eigenlijk de layout toegepast van deze wiki door alle elementen op dezelfde volgorde onder elkaar weer te geven. Wij hebben dus geen schetsen gemaakt.
