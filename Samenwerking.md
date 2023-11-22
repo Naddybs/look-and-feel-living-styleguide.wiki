@@ -1,8 +1,9 @@
 ##  Samenwerking algemeen
-yuh
-## Hoe waren de taken verdeeld?
+Over het algemeen verliep de samenwerking goed. Wij begonnen in de analyseerfase. In deze fase ging je samen met alle mensen uit je groepje opzoeken welke elementen en visuele aspecten van belang waren in de Funda site. Je brengt dus in kaart welke huisstijl onderdelen gebruikt worden en het resultaat is een interface inventory. 
 
-Voorbeeld van wat je kan toevoegen in jouw stukje:
+Wij verzamelden alle onderdelen op een gezamenlijk miro bord. Er werden meerdere vakjes gemaakt waarin iedereen al zijn bevindingen kon neerzetten. Eigenlijk was er niet echt een duidelijke verdeling met wat iedereen precies moest doen. Iedereen vulde gewoon op hetzelfde moment dingen in op het miro bord. Dit is misschien een goed feedbackpuntje voor de volgende keer; waarbij we wellicht een hele duidelijke verdeling maken zodat iedereen de kans krijgt om even veel in te brengen.
+
+## Hoe waren de taken verdeeld?
 
 ### Sammy:
 
