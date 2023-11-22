@@ -4,16 +4,9 @@ yuh
 
 Voorbeeld van wat je kan toevoegen in jouw stukje:
 
-- Permalink toevoegen
-- Uitleggen wat ik gedaan heb aan de hand van deze code
-- Uitleggen wat mijn taak en opdracht was
-
 ### Sammy:
 
 ### Sascha:
-- Permalink toevoegen
-- Uitleggen wat ik gedaan heb aan de hand van deze code
-- Uitleggen wat mijn taak en opdracht was
 
 ### Riley:
 
