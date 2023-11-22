@@ -1,15 +1,15 @@
 ##  Samenwerking algemeen
 Over het algemeen verliep de samenwerking goed. Wij begonnen in de analyseerfase. In deze fase ging je samen met alle mensen uit je groepje opzoeken welke elementen en visuele aspecten van belang waren in de Funda site. Je brengt dus in kaart welke huisstijl onderdelen gebruikt worden en het resultaat is een interface inventory. 
 
-Wij verzamelden alle onderdelen op een gezamenlijk miro bord. Er werden meerdere vakjes gemaakt waarin iedereen al zijn bevindingen kon neerzetten. Eigenlijk was er niet echt een duidelijke verdeling met wat iedereen precies moest doen. Iedereen vulde gewoon op hetzelfde moment dingen in op het miro bord. Dit is misschien een goed feedbackpuntje voor de volgende keer; waarbij we wellicht een hele duidelijke verdeling maken zodat iedereen de kans krijgt om even veel in te brengen.
+Wij verzamelden alle onderdelen op een gezamenlijk miro bord. Er werden meerdere vakjes gemaakt waarin iedereen al zijn bevindingen kon neerzetten. Eigenlijk was er niet echt een duidelijke verdeling met wat iedereen precies moest doen. Iedereen vulde gewoon op hetzelfde moment dingen in op het miro bord. Dit is misschien een goed feedbackpuntje voor de volgende keer; waarbij we wellicht een hele duidelijke verdeling maken zodat iedereen de kans krijgt om evenveel in te brengen.
 
 Bij het coderen was er echter wel een duidelijke verdeling van taken. Dit is ook erg prettig, zodat je niet ongewenst code aanpast van je medegroepsgenoten. Daarnaast helpt het ook met het mergen dat iedereen gewoon zijn of haar eigen stukje heeft gemaakt. Alle technische code aspecten worden uitgelegd in de bouwfase van deze wiki en de takenverdeling zal hieronder beschreven worden. 
 
 ## Hoe waren de taken verdeeld?
-Er waren uitdagingen met initatiefneming, wat leidde tot een dubbele aanpak van de interface inventory. Dit werd opgelost door ons werk te combineren. Tijdens school besprekingen verdeelden we eerlijk taken en richtte iedereen zich op 2 componenten. om elkaars voortgang ook thuis bij te houden probeerden we via de app contact te houden en dit te bespreken.
+Er waren uitdagingen met initatiefneming, wat leidde tot een dubbele aanpak van de interface inventory. Dit werd opgelost door ons werk te combineren. Tijdens school besprekingen verdeelden we eerlijk taken en richtte iedereen zich op 2 componenten. Om elkaars voortgang ook thuis bij te houden probeerden we via de app contact te houden en dit te bespreken.
 
 ### Sammy:
-Ik ben gestart aan de wiki, daarbij heb ik de living styleguide grondig geanalyseerd. Waarna ik helaas afwezig was wegens prive-redenen.
+Ik ben gestart aan de wiki en daarbij heb ik de living styleguide grondig geanalyseerd. Waarna ik helaas afwezig was wegens prive-redenen.
 
 ### Sascha:
 
