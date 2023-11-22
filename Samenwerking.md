@@ -29,7 +29,3 @@ https://github.com/Naddybs/look-and-feel-living-styleguide/issues
 
 ### Tweede issue
 <img width="677" alt="image" src="https://github.com/Naddybs/look-and-feel-living-styleguide/assets/144007519/32c1ff55-34fa-45e4-b888-0dcbd97c2906">
-
-
-
-## Waarom is dit goede bewijslast?
