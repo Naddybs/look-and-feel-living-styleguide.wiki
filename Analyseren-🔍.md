@@ -1,7 +1,7 @@
 #  Interface inventory
 
 ### Inleiding
-Tijdens de analysefase beschrijf ik de Interface Inventory die ik samen met mijn groepje heb gemaakt voor ons project bij Funda. De Interface Inventory creëert een gestructureerd overzicht van de huisstijl elementen die zullen worden toegepast. Hierbij hebben wij de volgende elementen onderverdeeld:
+Tijdens de analysefase wordt de Interface Inventory beschreven die is gemaakt voor het project bij Funda. De Interface Inventory creëert een gestructureerd overzicht van de huisstijl elementen die zullen worden toegepast. Hierbij hebben wij de volgende elementen onderverdeeld:
 > * Colors
 > * Icons
 > * Compositions and Hierarchy 
