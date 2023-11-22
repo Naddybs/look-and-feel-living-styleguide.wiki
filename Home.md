@@ -1,1 +1,5 @@
 Welcome to the look-and-feel-living-styleguide wiki!
+
+In deze wiki zal er toegelicht worden hoe er aan de hand van de development lifecycle een living styleguide is gebouwd voor het maken van de site voor Funda. Als je een site maakt met een bepaalde huisstijl is het belangrijk dat alle developers die meewerken aan het project weten welke aspecten en elementen zij op welke manier moeten implementeren. Zij moeten bijvoorbeeld exact dezelfde kleuren gebruiken. Wanneer hier geen duidelijke afspraken gemaakt over worden, kan dit ervoor zorgen dat de site geen cohesie heeft en rommelig overkomt. In een living styleguide worden telkens de gebruikte elementen geupdated, zodat de site zo goed mogelijk gemaakt wordt binnen de huisstijl van het bedrijf. 
+
+Wij maken een living styleguide voor Funda, omdat wij voor deze opdrachtgever een site maken met meerdere pagina's. Voor ons is het dus belangrijk dat iedereen op dezelfde manier met dezelfde code-elementen werkt aan de site en dit hebben wij duidelijk gemaakt in de living styleguide.
