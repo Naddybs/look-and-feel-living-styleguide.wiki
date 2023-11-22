@@ -8,6 +8,7 @@ Bij het coderen was er echter wel een duidelijke verdeling van taken. Dit is ook
 ## Hoe waren de taken verdeeld?
 
 ### Sammy:
+Ik ben gestart aan de wiki, daarbij heb ik de living styleguide grondig geanalyseerd. Waarna ik helaas afwezig was wegens prive-redenen.
 
 ### Sascha:
 
@@ -18,6 +19,7 @@ Bij het coderen was er echter wel een duidelijke verdeling van taken. Dit is ook
 ### Jasper:
 
 ## Wat werd er gedaan als een taak af was?
+Er werd gedaan wat er moest gebeuren, waarna er niet veel reactie verder kwam.
 
 ## Welke feedback hebben we gekregen en hoe hebben we dit verwerkt als groep?
 https://github.com/Naddybs/look-and-feel-living-styleguide/issues 
