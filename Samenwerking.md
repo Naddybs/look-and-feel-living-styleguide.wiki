@@ -9,7 +9,7 @@ Bij het coderen was er echter wel een duidelijke verdeling van taken. Dit is ook
 Er waren uitdagingen met initatiefneming, wat leidde tot een dubbele aanpak met betrekking tot het documenteren van de interface inventory. Dit werd opgelost door ons werk te combineren. Tijdens schoolbesprekingen verdeelden we eerlijk taken en richtte iedereen zich op 2 componenten. Om elkaars voortgang ook thuis bij te houden probeerden we via de app contact te houden en dit te bespreken.
 
 ### Sammy:
-Ik ben gestart aan de wiki en daarbij heb ik de living styleguide grondig geanalyseerd. Waarna ik helaas afwezig was wegens prive-redenen.
+Ik ben gestart aan de wiki en daarbij heb ik de living styleguide grondig geanalyseerd. Ik onder andere vragen gesteld over wat mij allemaal opviel in de huidige brandguide van Funda en hoe ze dat toepassen. Dit heb ik op een goede manier weten te documenteren, ook zodat mijn teamgenoten een duidelijke structuur hebben bij het documenteren. Dit hebben we later ingevoegd bij de huidige wiki. Waarna ik helaas afwezig was wegens prive-redenen.
 
 ### Sascha:
 Allereerst  wilde ik graag begrijpen wat de opdracht precies inhield. Ik las daarom goed de instructies door waarna ik aan de slag ging met het verzamelen van elementen voor de interface inventory. Dit deden we dus op individueel gebied in een gezamenlijk project. Vantevoren had je dus niet perse een specifiek onderwerp waar je je op richtte, dus je koos binnen het miro bord eigenlijk je eigen onderdeel en hier ging je elementen voor verzamelen. Ik richtte mij vooral op de media aspecten en de logo's. Daarnaast voegde ik hier en daar andere elementen toe bij andere onderwerpen.
