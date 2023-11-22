@@ -25,6 +25,7 @@ Er werd gedaan wat er moest gebeuren, waarna er niet veel reactie verder kwam. V
 
 ## Welke feedback hebben we gekregen en hoe hebben we dit verwerkt als groep?
 De ontvangen feedback omvatte aangewezen issues, die we van plan zijn mee te nemen en te verwerken in de volgende opdracht.
+
 https://github.com/Naddybs/look-and-feel-living-styleguide/issues 
 
 ### Eerste issue
